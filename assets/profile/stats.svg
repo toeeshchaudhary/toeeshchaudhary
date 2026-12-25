@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Toeesh Chaudhary&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 4, Total Commits  (last year) : 1459, Total PRs: 3, Total Issues: 1, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 4, Total Commits  (last year) : 1461, Total PRs: 3, Total Issues: 1, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 192.21098400221663;
+        stroke-dashoffset: 192.2069290154701;
       }
     }
   
